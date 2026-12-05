@@ -1,5 +1,7 @@
 # Game Input Lock
 
+**Tired of your IME popping up mid-game?**
+
 A lightweight, zero-residue Windows utility that locks your keyboard input to **US English** while gaming.
 
 No matter how many times you press `Shift`, `Ctrl`, `Space`, `Ctrl+Space`, `Alt+Shift`, `Ctrl+Shift`, or `Win+Space` in-game, your IME (Chinese, Japanese, Korean, etc.) or alternate keyboard layouts won't accidentally pop up and interrupt your controls. When you're done playing, click **Restore Normal Input** (or simply close the app / reboot) to return to your previous input method immediately.
